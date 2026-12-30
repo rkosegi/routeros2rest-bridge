@@ -19,7 +19,7 @@ go 1.27
 tool github.com/oapi-codegen/oapi-codegen/v2/cmd/oapi-codegen
 
 require (
-	dario.cat/mergo v1.0.2
+	dario.cat/mergo v1.1.0
 	github.com/getkin/kin-openapi v0.154.0
 	github.com/gorilla/handlers v1.5.2
 	github.com/gorilla/mux v1.8.1
